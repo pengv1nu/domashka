@@ -37,8 +37,12 @@ const removeFirstOccurrences = (str, subStr) => {
 const getRectangleString = (width, height) => {
     let result = '';
     for (let i = 0; i < height; i++) {
-        result += '*'.repeat(width) + '\n';
+        if (i === 0 || i === height - 1) {
+            result += '*'.repeat(width) + '\n';
+        } else {
+            result += '*' + ' '.repeat(width - 2) + '*' + '\n';
+        }
     }
     return result.trim();
 }
-console.log(getRectangleString(5, 3));
+console.log(getRectangleString(5, 5));
