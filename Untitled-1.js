@@ -45,4 +45,4 @@ const getRectangleString = (width, height) => {
     }
     return result.trim();
 }
-console.log(getRectangleString(5, 5));
+console.log(getRectangleString(5, 4));
